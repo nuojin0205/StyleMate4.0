@@ -1,0 +1,43 @@
+import type { InspirationCard } from "../types";
+
+export const MOCK_INSPIRATION: InspirationCard[] = [
+  {
+    id: "insp-1",
+    title: "松弛气质风通勤穿搭",
+    sourceType: "trend",
+    styleTags: ["气质", "通勤"],
+    weatherText: "15–22℃ 阴天",
+    sceneText: "上班 / 周末",
+    structure: "风衣 + 白色内搭 + 直筒裤 + 乐福鞋",
+    replicateTip: "用基础色和长线条外套提升气质感",
+    wardrobeMatch: "若有白色内搭与直筒裤可直接复刻",
+    missingItems: "米色中长款风衣",
+    searchKeyword: "米色中长款风衣 女 春秋 通勤",
+  },
+  {
+    id: "insp-2",
+    title: "法式简约温柔日常",
+    sourceType: "editorial",
+    styleTags: ["温柔", "休闲"],
+    weatherText: "18–25℃ 晴或多云",
+    sceneText: "约会 / 周末",
+    structure: "针织开衫 + 半裙 + 玛丽珍鞋 + 小方包",
+    replicateTip: "低饱和配色与柔软面料是关键",
+    wardrobeMatch: "可与衣橱中的针织衫、半裙组合",
+    missingItems: "浅色系玛丽珍鞋",
+    searchKeyword: "玛丽珍鞋 女 复古 温柔",
+  },
+  {
+    id: "insp-3",
+    title: "Clean fit 城市户外",
+    sourceType: "trend",
+    styleTags: ["休闲", "气质"],
+    weatherText: "微凉有风",
+    sceneText: "户外 / 通勤",
+    structure: "防风夹克 + 连帽卫衣 + 工装裤 + 运动鞋",
+    replicateTip: "注重层次与行动便利，避免拖地裤脚",
+    wardrobeMatch: "卫衣、运动鞋类单品易匹配",
+    missingItems: "轻薄防风夹克",
+    searchKeyword: "防风夹克 城市通勤 薄款 男 女",
+  },
+];
